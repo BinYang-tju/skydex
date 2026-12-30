@@ -2,7 +2,7 @@
 id: gaia-dr4-four-uv-verified-detached-dark-companions
 name: "Gaia DR4 6322657060506575872 (TYC 5015-00637-1)"
 batch_count: 4
-short_description: "Four bright (G=9.0-11.1) Gaia DR4 AstroSpectroSB1 giants with 1.59-1.86 Msun companions verified dark across photocenter dilution, 1,707-giant GALEX NUV locus, Gaia RVS line dilution, and epoch photometry"
+short_description: "Four bright Gaia DR4 AstroSpectroSB1 giants with 1.59-1.86 Msun companions verified dark in GALEX NUV and Gaia RVS"
 claim: "Four previously unreported bright high-latitude Gaia DR4 AstroSpectroSB1 giants (G=9.01-11.11, |b|=15.8-40.2 deg, 54-197 sigma) host 1.59-1.86 Msun companions (m2_lower=1.51-1.77 Msun) passing four independent companion-light audits: astrometric-vs-RV photocenter fluxratio <=0.014 (upper <0.030), empirical GALEX NUV excess -0.44 to +0.34 mag against 1,707 matched single giants, zero Gaia DR4 RVS spectral-line dilution against 42 local twins, and 1-3 mmag Gaia photometric stability."
 claim_type: new discovery
 kind: compact-object-binary-candidate
