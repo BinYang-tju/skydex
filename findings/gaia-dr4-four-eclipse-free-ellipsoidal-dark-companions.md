@@ -2,7 +2,7 @@
 id: gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions
 name: "Gaia DR4 2009208966914852096 (TIC 318522357)"
 batch_count: 4
-short_description: "Four eclipse-free Gaia DR4 SB1 cool giants missed by vari_compact_companion, led by a 3.28 Msun northern mass-gap candidate verified across Gaia, 6.75-yr ZTF, and TESS"
+short_description: "Four eclipse-free Gaia DR4 SB1 cool giants, led by a 3.28 Msun northern candidate verified in Gaia, ZTF, and TESS"
 claim: "Four Roche-consistent Gaia DR4 SB1 cool giants omitted from vari_compact_companion and bh_two_body_orbit pass RV-conjunction eclipse auditing across Gaia DR4 epoch photometry, TESS raw SAP light curves, and 6.75-7.48 yr IRSA ZTF photometry, showing zero companion eclipse at superior conjunction (phase 0), achromatic gravity-darkened P_orb/2 double waves, and stripped-giant lower limits m2>=1.42-2.39 Msun (Gaia nominal 2.16-3.28 Msun)."
 claim_type: new discovery
 kind: compact-object-binary-candidate
