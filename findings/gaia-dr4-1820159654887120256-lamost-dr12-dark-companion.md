@@ -2,14 +2,13 @@
 id: gaia-dr4-1820159654887120256-lamost-dr12-dark-companion
 name: "Gaia DR4 1820159654887120256 (LAMOST J200054.05+162622.9)"
 short_description: "Circular 1,094 d Gaia DR4 AstroSpectroSB1 K4 giant with a 2.07 Msun dark companion vetted via LAMOST DR12 LRS"
-claim: "Gaia DR4 1820159654887120256 (LAMOST J200054.05+162622.9; G=12.06, b=-7.22 deg) is upgraded from a Gaia DR3 SB1 to a 94.2-sigma 3D Gaia DR4 AstroSpectroSB1 orbit (P=1,093.81 +/- 3.20 d, e=0.0157 +/- 0.0122, i=103.46 +/- 0.64 deg, gof=-0.55) with near-zero photocenter dilution (fluxratio = +0.0037, upper = 0.0300) and companion mass m2 = 2.07 [1.96-2.18] Msun (remaining >= 1.39 Msun even for a stripped 0.8 Msun primary). Public LAMOST DR12 v2.0 low-resolution spectroscopy (obsid=1046711178, SNR_g=136.6) compared against 12 matched single LAMOST DR12 twin giants shows zero blue-optical continuum veiling (Ca II K depth 0.771 vs 0.760 +/- 0.015; CH G-band 0.325 vs 0.323 +/- 0.024), excluding a single 2.07 Msun A2V main-sequence companion at +17.3 sigma in Ca II K (+14.2 sigma at m2_lower=1.96 Msun) and +3.8 sigma in CH G-band; multi-epoch high-resolution follow-up is required to test faint equal-mass G-dwarf inner binaries."
+claim: "Gaia DR4 1820159654887120256 (G=12.06, b=-7.22 deg) is upgraded from a DR3 SB1 to a 94.2-sigma 3D AstroSpectroSB1 orbit (P=1,093.8 d, e=0.016, i=103.5 deg, fluxratio=+0.0037 <0.030, m2=2.07 [1.96-2.18] Msun; >=1.39 Msun even at M1=0.8 Msun). Public LAMOST DR12 LRS (obsid=1046711178, SNR_g=137) vs 12 twin giants shows zero dilution (Ca II K 0.771 vs 0.760+/-0.015), excluding a 2.07 Msun A2V companion at +17.3 sigma; hi-res follow-up is needed for inner binaries."
 claim_type: new discovery
 kind: compact-object-binary-candidate
 uat:
   - Compact binary stars
   - Astrometric binary stars
   - Neutron stars
-  - Stellar mass black holes
 moving: false
 discoverer: "Bin Yang (@BinYang-tju)"
 discovered_date: "2027-01-01"
@@ -22,6 +21,7 @@ images:
   blink_surveys:
     - dss2
     - ps1
+    - legacy
     - unwise
 
 coords:
@@ -51,42 +51,33 @@ summary_rows:
 
 viewer_data:
   plot:
-    mode: scatter
-    title: "LAMOST DR12 Blue-Optical Line Depths: Gaia DR4 1820159654887120256 vs 12 Matched Single Twins & Companion Dilution Models"
-    x_label: "Ca II K (3933 Å) fractional absorption depth"
-    y_label: "CH G-band (4305 Å) fractional absorption depth"
+    made_from: {"file": "findings/code/gaia-dr4-1820159654887120256-lamost-dr12-dark-companion/lamost_dr12_line_depths_chart.csv", "x": "cak_depth_pct", "y": ["gband_depth_pct"], "by": "group"}
+    mode: "scatter"
+    x_label: "Ca II K (3933 A) absorption depth (%)"
+    y_label: "CH G-band (4305 A) absorption depth (%)"
     series:
-      - label: "12 Matched Single LAMOST DR12 Twin Giants (median CaK=0.760, Gband=0.323)"
-        color: "#8C96A0"
+      - label: "12 matched single LAMOST DR12 twin giants"
+        style: points
         points:
-          - [0.7428, 0.3376, 0.015]
-          - [0.7775, 0.3451, 0.015]
-          - [0.7687, 0.3167, 0.015]
-          - [0.7983, 0.3403, 0.015]
-          - [0.6960, 0.3021, 0.015]
-          - [0.7585, 0.3038, 0.015]
-          - [0.7662, 0.3294, 0.015]
-          - [0.7609, 0.2998, 0.015]
-          - [0.7709, 0.3319, 0.015]
-          - [0.7533, 0.3371, 0.015]
-          - [0.7475, 0.2975, 0.015]
-          - [0.7506, 0.3094, 0.015]
-      - label: "Gaia DR4 1820159654887120256 (LAMOST DR12 obsid 1046711178: zero dilution)"
-        color: "#0072B2"
+          [[74.28, 33.76], [77.75, 34.51], [76.87, 31.67], [79.83, 34.03], [69.6, 30.21], [75.85, 30.38], [76.62, 32.94], [76.09, 29.98],
+           [77.09, 33.19], [75.33, 33.71], [74.75, 29.75], [75.06, 30.94]]
+      - label: "Gaia DR4 1820159654887120256 (LAMOST DR12 obsid 1046711178)"
+        style: points
         points:
-          - [0.7707, 0.3249, 0.018]
-      - label: "Predicted if Single 2.07 Msun A2V Companion (EXCLUDED at +17.3σ CaK, +3.8σ Gband)"
-        color: "#D55E00"
+          [[77.07, 32.49]]
+      - label: "Predicted single 2.07 Msun A2V companion (excluded +17.3 sigma)"
+        style: points
         points:
-          - [0.5100, 0.2350, 0.018]
-      - label: "Predicted if 2 x 1.04 Msun G-Dwarf Inner Binary (+1.4σ CaK; NOT excluded by LRS)"
-        color: "#CC79A7"
+          [[51, 23.5]]
+      - label: "Predicted 2 x 1.04 Msun G-dwarf inner binary (+1.4 sigma, allowed)"
+        style: points
         points:
-          - [0.7500, 0.3180, 0.018]
-
+          [[75, 31.8]]
 reproduce:
   command: "python3 findings/code/gaia-dr4-1820159654887120256-lamost-dr12-dark-companion/verify_1820159654887120256_lamost_dr12.py"
   files:
+    - path: findings/code/gaia-dr4-1820159654887120256-lamost-dr12-dark-companion/lamost_dr12_line_depths_chart.csv
+      label: The numbers in the chart
     - path: "findings/code/gaia-dr4-1820159654887120256-lamost-dr12-dark-companion/target_and_orbit.csv"
       label: "Gaia DR4 AstroSpectroSB1 orbit, mass parameters, and LAMOST DR12 obsid 1046711178 line depths"
     - path: "findings/code/gaia-dr4-1820159654887120256-lamost-dr12-dark-companion/lamost_dr12_12twins_metrics.csv"
