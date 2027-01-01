@@ -3,7 +3,7 @@ id: gaia-dr4-four-southern-galah-skymapper-dark-companions
 name: "Gaia DR4 5286476512216959232 (TIC 167525114)"
 batch_count: 4
 short_description: "Four southern Gaia DR4 giant binaries (1.41-1.55 Msun) vetted dark with GALAH DR4 (R=28,000) and SkyMapper u/v"
-claim: "Four previously unreported southern Gaia DR4 giant binaries (m2 = 1.41-1.55 Msun; m2_lower = 1.35-1.46 Msun; P = 497-1,218 d) pass strict zero photocenter dilution (fluxratio = -0.014 to +0.029, upper <= 0.038), public 3.9-m AAT/HERMES GALAH DR4 (R=28,000) single-lined spectral audits (CCD1 line depth ratio 0.973-0.986, residual secondary CCF <= +0.29%, quiescent Halpha core 0.133-0.253, normal [Ba/Fe] = -0.07 to +0.01), and an empirical 175-giant SkyMapper DR4 u (350 nm) and v (384 nm) locus (z_ug = -1.75 to +1.18, z_vg = -1.57 to +1.08), ruling out single main-sequence companions and luminous inner binaries. The same pipeline independently verifies the 2.13 Msun candidate Gaia DR4 5468674518174169984 (Pieck 2026) and reproduces Gaia BH2 as a positive control."
+claim: "Four previously unreported southern Gaia DR4 giant binaries (m2=1.41-1.55 Msun, m2_lower=1.35-1.46 Msun, P=497-1,218 d) pass zero photocenter dilution (fluxratio=-0.014 to +0.029, upper <=0.038), public 3.9-m AAT/HERMES GALAH DR4 R=28,000 audits (CCD1 0.973-0.986, CCF2 <=+0.29%, quiescent Halpha), and a 175-giant SkyMapper DR4 u/v locus (z_ug=-1.75 to +1.18). The same pipeline independently verifies 5468674518174169984 (Pieck 2026) and Gaia BH2."
 claim_type: new discovery
 kind: compact-object-binary-candidate
 uat:
@@ -21,7 +21,8 @@ images:
   survey: auto
   blink_surveys:
     - dss2
-    - skymapper
+    - ps1
+    - legacy
     - unwise
 
 coords:
@@ -58,115 +59,49 @@ summary_rows:
 
 viewer_data:
   plot:
-    mode: scatter
-    title: "SkyMapper DR4 u (350 nm) & v (384 nm) Standardized Excess: 4 New Southern Dark-Companion Candidates vs 175 Single Giants"
-    x_label: "SkyMapper u-band excess z_(u-g) (+ = UV-brighter than single giants, σ)"
-    y_label: "SkyMapper v-band excess z_(v-g) (+ = UV-brighter than single giants, σ)"
+    made_from: {"file": "findings/code/gaia-dr4-four-southern-galah-skymapper-dark-companions/skymapper_uv_excess_chart.csv", "x": "z_ug", "y": ["z_vg"], "by": "group"}
+    mode: "scatter"
+    x_label: "SkyMapper u-band excess z_(u-g) (+ = UV-brighter, sigma)"
+    y_label: "SkyMapper v-band excess z_(v-g) (+ = UV-brighter, sigma)"
     series:
-      - label: "GALAH+SkyMapper Single Control Giants (86 of 175 within ±4.5σ; σ_ug=0.0564, σ_vg=0.0468)"
-        color: "#8C96A0"
+      - label: "Single control giants (171 of 175 within +-4.5 sigma)"
+        style: points
         points:
-          - [-2.541, -1.966, 0.12]
-          - [-2.235, -1.986, 0.12]
-          - [-2.061, -1.430, 0.12]
-          - [-1.897, -1.539, 0.12]
-          - [-1.771, -1.603, 0.12]
-          - [-1.617, -1.645, 0.12]
-          - [-1.584, -2.548, 0.12]
-          - [-1.345, -0.974, 0.12]
-          - [-1.186, -0.393, 0.12]
-          - [-1.131, -0.092, 0.12]
-          - [-1.064, -1.206, 0.12]
-          - [-1.012, -0.577, 0.12]
-          - [-0.942, -0.267, 0.12]
-          - [-0.865, -0.460, 0.12]
-          - [-0.828, -0.991, 0.12]
-          - [-0.820, -0.350, 0.12]
-          - [-0.744, 0.344, 0.12]
-          - [-0.731, -0.646, 0.12]
-          - [-0.682, 0.165, 0.12]
-          - [-0.637, -0.923, 0.12]
-          - [-0.560, 0.053, 0.12]
-          - [-0.551, -0.367, 0.12]
-          - [-0.542, -0.804, 0.12]
-          - [-0.540, -1.236, 0.12]
-          - [-0.502, -0.902, 0.12]
-          - [-0.468, -0.253, 0.12]
-          - [-0.400, -0.050, 0.12]
-          - [-0.370, -0.639, 0.12]
-          - [-0.338, -0.242, 0.12]
-          - [-0.334, 0.142, 0.12]
-          - [-0.325, -1.357, 0.12]
-          - [-0.304, -0.742, 0.12]
-          - [-0.288, -0.168, 0.12]
-          - [-0.214, -0.253, 0.12]
-          - [-0.208, -0.205, 0.12]
-          - [-0.199, -0.145, 0.12]
-          - [-0.182, -0.246, 0.12]
-          - [-0.140, -0.745, 0.12]
-          - [-0.137, -0.419, 0.12]
-          - [-0.111, -0.229, 0.12]
-          - [-0.095, -0.139, 0.12]
-          - [-0.082, -0.828, 0.12]
-          - [-0.078, 0.135, 0.12]
-          - [-0.030, -0.082, 0.12]
-          - [0.002, -0.166, 0.12]
-          - [0.012, 0.373, 0.12]
-          - [0.058, -0.780, 0.12]
-          - [0.106, -0.384, 0.12]
-          - [0.187, 0.756, 0.12]
-          - [0.219, 0.104, 0.12]
-          - [0.224, 0.252, 0.12]
-          - [0.266, 0.694, 0.12]
-          - [0.300, -0.292, 0.12]
-          - [0.335, 0.427, 0.12]
-          - [0.350, 0.005, 0.12]
-          - [0.394, 0.284, 0.12]
-          - [0.427, -0.111, 0.12]
-          - [0.468, 0.735, 0.12]
-          - [0.528, 0.266, 0.12]
-          - [0.536, 0.384, 0.12]
-          - [0.563, -0.057, 0.12]
-          - [0.641, 0.087, 0.12]
-          - [0.665, 0.419, 0.12]
-          - [0.671, 0.985, 0.12]
-          - [0.681, 1.088, 0.12]
-          - [0.687, 2.077, 0.12]
-          - [0.794, 0.936, 0.12]
-          - [0.808, 0.788, 0.12]
-          - [0.917, 1.058, 0.12]
-          - [1.047, 0.422, 0.12]
-          - [1.239, 1.079, 0.12]
-          - [1.271, 1.119, 0.12]
-          - [1.336, 1.096, 0.12]
-          - [1.386, 0.853, 0.12]
-          - [1.411, 1.145, 0.12]
-          - [1.512, 1.316, 0.12]
-          - [1.524, 1.271, 0.12]
-          - [1.616, 1.270, 0.12]
-          - [1.677, 1.668, 0.12]
-          - [1.884, 1.962, 0.12]
-          - [1.982, 2.056, 0.12]
-          - [2.769, 2.317, 0.12]
-          - [2.823, 3.318, 0.12]
-          - [3.237, 4.489, 0.12]
-          - [3.696, 4.399, 0.12]
-          - [4.412, 4.065, 0.12]
-      - label: "Four New Southern GALAH+SkyMapper Dark-Companion Candidates (zero UV excess)"
-        color: "#0072B2"
+          [[-0.03, -0.08], [2.97, 3.15], [0.79, 0.94], [-0.33, -0.3], [-0.74, 0.34], [-2.21, -1.75], [0.68, 0.62], [-2.06, -1.43],
+           [0.27, 0.69], [-0.53, -0.02], [0.67, 0.98], [1.88, 1.96], [0.64, 0.09], [-0.18, -0.25], [-0.06, -0.62], [-0.9, -1.2],
+           [-1.62, -1.65], [0.81, 0.79], [3.95, 4.4], [-0.37, -0.72], [-0.14, -0.42], [2.77, 2.32], [-1.92, -2.21], [0.35, 0],
+           [-0.14, -0.74], [1.62, 1.27], [1.39, 0.85], [0.43, -0.11], [2.82, 3.32], [0.28, 0.18], [0.68, 1.09], [0.98, 1],
+           [0.01, 0.16], [-0.5, -0.9], [-0.83, -0.99], [0.11, -0.38], [-0.14, -0.64], [-1.05, -1.59], [-0.45, -1.38], [-0.64, -0.92],
+           [-0.68, 0.16], [1.98, 2.06], [-0.71, -0.64], [0.09, 0.32], [-0.96, -0.58], [-0.65, -0.42], [-0.55, -0.37], [-1.13, -0.09],
+           [-0.21, -0.25], [-1.34, -0.97], [-1.06, -1.21], [-2.24, -1.99], [-0.35, -0.36], [0.39, 0.28], [0.53, 0.79], [-0.37, -0.64],
+           [0.19, -0.09], [-0.33, 0.14], [1.27, 1.36], [1.51, 1.48], [-0.31, -0.08], [0.8, 0.73], [-1.9, -1.54], [0.47, 0.74],
+           [0.56, -0.06], [0.22, 0.14], [-0.12, -0.13], [1.51, 1.32], [0.69, 0.62], [0.67, 0.99], [0.65, 0.35], [0.69, 2.08],
+           [1.49, 1.44], [1.37, 1.01], [-0.54, -1.24], [-0.48, -1.08], [1.98, 1.85], [-0.32, -1.36], [1.31, 0.3], [-0.14, -0.37],
+           [-0.3, -0.65], [-0.08, 0.14], [0.22, 0.25], [-0.83, -0.34], [0.54, 0.38], [0.06, -0.78], [-0.56, -0.96], [-0.08, -0.83],
+           [0.34, 0.43], [0.67, 0.42], [-0.34, -0.24], [-0.1, -0.14], [0.45, 0.78], [-0.94, -0.27], [-0.11, -0.23], [-1.84, -1.72],
+           [2.25, 2.03], [0.59, 0.34], [0.3, -0.29], [1.05, 0.42], [-0.34, -0.64], [-0.21, -0.43], [0, -0.17], [0.02, 0.38],
+           [1.41, 1.14], [-0.55, -0.05], [-2.4, -1.67], [-0.87, -0.46], [-0.08, 0.49], [0.13, 0.16], [0.19, 0.76], [3.7, 4.4],
+           [-0.82, -0.35], [0.37, 0.67], [0.53, 0.27], [-0.78, -0.42], [1.24, 1.08], [-1.77, -1.6], [3.37, 3.6], [-2.54, -1.97],
+           [1.56, 1.27], [-0.2, -0.14], [3.24, 4.49], [0.41, 0.52], [0.34, 0.67], [-0.21, -0.2], [0.92, 1.06], [-0.47, -0.25],
+           [-0.55, -0.35], [0.76, -0.31], [1.72, 1.29], [-0.09, 0.14], [0.82, 0.59], [2.81, 2.63], [-1.52, -1.73], [-1.01, -0.58],
+           [0.33, 0.01], [1.67, 2.04], [0, -0.17], [-0.82, -0.75], [-1.19, -0.39], [-0.19, 0.32], [0.5, 0.45], [0.01, 0.37],
+           [4.41, 4.06], [-1.2, -1.12], [-0.54, -0.8], [1.08, 0.77], [-1.16, -0.99], [-0.29, -0.17], [0.26, 0.19], [-0.21, -0.98],
+           [-0.73, -0.53], [-0.4, -0.05], [1.41, 1.65], [-0.3, -0.74], [0.22, 0.1], [-0.56, 0.05], [-0.22, -0.14], [-0.73, -0.65],
+           [-1.13, -3.04], [-1.69, -2.04], [0.54, -0.24], [-1.58, -2.55], [-1.6, -1.52], [1.68, 1.67], [1.27, 1.12], [-0.54, -0.03],
+           [-0.1, -0.12], [1.34, 1.1], [1.52, 1.27]]
+      - label: "Four new southern dark-companion candidates"
+        style: points
         points:
-          - [-1.75, -1.57, 0.25]
-          - [0.54, -0.86, 0.25]
-          - [0.33, -0.09, 0.25]
-          - [1.18, 1.08, 0.25]
-      - label: "Independent Verification: Gaia DR4 5468674518174169984 (Pieck 2026; m2=2.13 Msun)"
-        color: "#009E73"
+          [[-1.75, -1.57], [0.54, -0.86], [0.33, -0.09], [1.18, 1.08]]
+      - label: "Independent verification: 5468674518174169984 (Pieck 2026)"
+        style: points
         points:
-          - [0.64, 0.86, 0.25]
-
+          [[0.64, 0.86]]
 reproduce:
   command: "python3 findings/code/gaia-dr4-four-southern-galah-skymapper-dark-companions/verify_southern_galah_skymapper.py"
   files:
+    - path: findings/code/gaia-dr4-four-southern-galah-skymapper-dark-companions/skymapper_uv_excess_chart.csv
+      label: The numbers in the chart
     - path: "findings/code/gaia-dr4-four-southern-galah-skymapper-dark-companions/gaia_dr4_clean_orbits_1882_summary.csv"
       label: "All-sky 1,882 clean Gaia DR4 orbits reproducing the 272 zero-dilution pool (119 N / 153 S)"
     - path: "findings/code/gaia-dr4-four-southern-galah-skymapper-dark-companions/galah_dr4_11_zero_dil_matches.csv"
