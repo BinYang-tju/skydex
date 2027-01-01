@@ -1,7 +1,7 @@
 ---
 id: gaia-dr4-1820159654887120256-lamost-dr12-dark-companion
 name: "Gaia DR4 1820159654887120256 (LAMOST J200054.05+162622.9)"
-short_description: "Circular 1,094 d Gaia DR4 AstroSpectroSB1 K4 giant with a 2.07 Msun dark companion vetted via public LAMOST DR12 LRS"
+short_description: "Circular 1,094 d Gaia DR4 AstroSpectroSB1 K4 giant with a 2.07 Msun dark companion vetted via LAMOST DR12 LRS"
 claim: "Gaia DR4 1820159654887120256 (LAMOST J200054.05+162622.9; G=12.06, b=-7.22 deg) is upgraded from a Gaia DR3 SB1 to a 94.2-sigma 3D Gaia DR4 AstroSpectroSB1 orbit (P=1,093.81 +/- 3.20 d, e=0.0157 +/- 0.0122, i=103.46 +/- 0.64 deg, gof=-0.55) with near-zero photocenter dilution (fluxratio = +0.0037, upper = 0.0300) and companion mass m2 = 2.07 [1.96-2.18] Msun (remaining >= 1.39 Msun even for a stripped 0.8 Msun primary). Public LAMOST DR12 v2.0 low-resolution spectroscopy (obsid=1046711178, SNR_g=136.6) compared against 12 matched single LAMOST DR12 twin giants shows zero blue-optical continuum veiling (Ca II K depth 0.771 vs 0.760 +/- 0.015; CH G-band 0.325 vs 0.323 +/- 0.024), excluding a single 2.07 Msun A2V main-sequence companion at +17.3 sigma in Ca II K (+14.2 sigma at m2_lower=1.96 Msun) and +3.8 sigma in CH G-band; multi-epoch high-resolution follow-up is required to test faint equal-mass G-dwarf inner binaries."
 claim_type: new discovery
 kind: compact-object-binary-candidate
