@@ -2,7 +2,7 @@
 id: gaia-dr4-four-southern-galah-skymapper-dark-companions
 name: "Gaia DR4 5286476512216959232 (TIC 167525114)"
 batch_count: 4
-short_description: "Four southern Gaia DR4 zero-dilution giant binaries (m2 = 1.41-1.55 Msun) vetted with public GALAH DR4 (R=28,000) and SkyMapper DR4 u/v"
+short_description: "Four southern Gaia DR4 giant binaries (1.41-1.55 Msun) vetted dark with GALAH DR4 (R=28,000) and SkyMapper u/v"
 claim: "Four previously unreported southern Gaia DR4 giant binaries (m2 = 1.41-1.55 Msun; m2_lower = 1.35-1.46 Msun; P = 497-1,218 d) pass strict zero photocenter dilution (fluxratio = -0.014 to +0.029, upper <= 0.038), public 3.9-m AAT/HERMES GALAH DR4 (R=28,000) single-lined spectral audits (CCD1 line depth ratio 0.973-0.986, residual secondary CCF <= +0.29%, quiescent Halpha core 0.133-0.253, normal [Ba/Fe] = -0.07 to +0.01), and an empirical 175-giant SkyMapper DR4 u (350 nm) and v (384 nm) locus (z_ug = -1.75 to +1.18, z_vg = -1.57 to +1.08), ruling out single main-sequence companions and luminous inner binaries. The same pipeline independently verifies the 2.13 Msun candidate Gaia DR4 5468674518174169984 (Pieck 2026) and reproduces Gaia BH2 as a positive control."
 claim_type: new discovery
 kind: compact-object-binary-candidate
